@@ -100,7 +100,7 @@ trackflow-mern/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Bhoomi2708/trackflow-mern.git
 cd trackflow-mern
 ```
 
